@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper **CTNet** has been accepted by **Pattern Recognition (PR)**!
+Our paper **CTNet** has been accepted by **Pattern Recognition**!
